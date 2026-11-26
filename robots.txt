@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nirvairsndhu.github.io/sitemap.xml
