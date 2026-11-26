@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Nirvair Sandhu</title>
+<link>https://nirvairsndhu.github.io/</link>
+<description>Writing by Nirvair Sandhu</description>
+<language>en</language>
+<atom:link href="https://nirvairsndhu.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>I'd Probably Ask Another AI</title>
+<link>https://nirvairsndhu.github.io/posts/id-probably-ask-another-ai/</link>
+<guid>https://nirvairsndhu.github.io/posts/id-probably-ask-another-ai/</guid>
+<description>&lt;p&gt;Suppose a chatbot returned a result that I didn't fully trust. My instinct would be to rephrase or repeat the query with a new bot, omitting the first bot's output (why on earth would I include it?). If the other bot gave a matching response, I would be happy to use the information and consider myself thorough.&lt;/p&gt;
+&lt;p&gt;This seemed less convincing after I read &lt;a href="https://proceedings.mlr.press/v267/kim25e.html"&gt;a paper investigating common errors by LLMs&lt;/a&gt;. In one test, several LLMs were asked to respond to a series of multiple-choice questions. The authors identified questions where two models failed and found that about 60% of the time, they chose the same incorrect option.&lt;/p&gt;
+&lt;p&gt;From my perspective, there would be little cause to investigate further. Both browser windows would show the same answer. Perhaps the only justification for looking further was the initial lack of certainty. With both bots giving the same answer, it's difficult to maintain any such suspicion.&lt;/p&gt;
+&lt;p&gt;However, reading &lt;a href="https://arxiv.org/html/2605.27371v1"&gt;a second paper&lt;/a&gt;, this time on how firms shortlist candidates, was more disturbing. The authors analyzed data from roughly four million applications to 156 firms, all using the same third-party provider.&lt;/p&gt;
+&lt;p&gt;They then simulated how many separate applications it would take for a 99.9% chance of at least one recommendation for human review. Assuming independent filtering decisions, the figure was 10. Using the third-party provider's tools, the corresponding figure rose to 25.&lt;/p&gt;
+&lt;p&gt;Were I to submit 10 applications for roles in my target career and receive no responses, I would likely consider shifting focus. It would seem unlikely that I would enquire as to the origin of the recruitment technology, but I would retain the list of 10 firms, perhaps weighting my memory towards the most promising. More worryingly, I could readily infer some guidance on my career path.&lt;/p&gt;
+&lt;p&gt;Naturally, I will continue to seek help from external sources. For example, if faced with a question requiring calculation of a molarity and two bots returned the same answer, I could consult a peer. At minimum, we could agree on the term(s) that go in the denominator of our working. From there we can identify where our calculations diverge.&lt;/p&gt;
+&lt;p&gt;There is a reasonable chance that we will reproduce the bots' answer, but this would come with greater understanding.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>
